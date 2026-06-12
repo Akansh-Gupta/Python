@@ -1,0 +1,23 @@
+no1=input("Enter first number :")
+no2=input("Enter second number :")
+no3=20;
+print("no1+no2=",no1+no2)
+print(type(no1))
+print(type(no2))
+print(type(no3))
+
+print("------------------------------------------")
+print("------------------------------------------")
+print("------------------------------------------")
+print("------------------------------------------")
+
+empId=input("Enter employee ID :")
+name=input("Enter name :")
+salary=input("Enter salary :")
+gender=input("Enter gender :")
+married=input("Are you married? [True/False] :")
+print(type(empId))
+print(type(name))
+print(type(salary))
+print(type(gender))
+print(type(married))

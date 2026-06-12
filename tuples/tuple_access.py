@@ -1,0 +1,11 @@
+tuple1=10,20,"hello",30,20
+print("Accessing tuple throungh index :")
+print(tuple[0])
+print(tuple[-2])
+print(tuple[-0])
+print("-----------------------------------")
+print("Accessing tuple throungh slice :")
+print(tuple[:])
+print(tuple[3:])
+print(tuple[::2])
+print(tuple[2:100])

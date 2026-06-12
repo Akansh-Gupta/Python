@@ -1,0 +1,25 @@
+print("POP() :")
+s1={10,50,60}
+print(s1)
+s1.pop()
+print(s1)
+s1.pop()
+print(s1)
+s1.pop()
+print(s1)
+print("------------------------------------")
+print("remove() :")
+s1={10,60}
+print(s1)
+s1.remove(60)
+print(s1)
+print("------------------------------------")
+print("clear() :")
+s1={10,60}
+print(s1)
+s1.clear()
+print(s1)
+print("------------------------------------")
+print("del() :")
+del s1
+print(s1)

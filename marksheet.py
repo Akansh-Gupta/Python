@@ -1,0 +1,24 @@
+rollNo=int(input("Enter your rollno. :"));
+name=input("Enter your name :");
+print("------Enter marks of 5 subjects-------");
+mark1=int(input("Enter marks of English subject :"));
+mark2=int(input("Enter marks of Hindi subject :"));
+mark3=int(input("Enter marks of Maths subject :"));
+mark4=int(input("Enter marks of Science subject :"));
+mark5=int(input("Enter marks of Social Science subject :"));
+
+print("--------------------------------------");  
+print("          Student Marksheet           ");  
+print("--------------------------------------");  
+print("Roll No :            ",rollNo);
+print("\nName :               ",name);
+print("\nEnglish:             ",mark1);
+print("\nHindi  :             ",mark2);
+print("\nMaths:               ",mark3);
+print("\nScience:             ",mark4);
+print("\nSocial Science:      ",mark5);
+print("--------------------------------------"); 
+print("Total Marks :        ",mark1+mark2+mark3+mark4+mark5);
+print("--------------------------------------");  
+print("Percentage :         ",(mark1+mark2+mark3+mark4+mark5)/5);
+print("--------------------------------------"); 

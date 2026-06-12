@@ -1,0 +1,17 @@
+list1=[10,20,30]
+list2=[20,90,70]
+list3=[10,20,30]
+print(list1==list2)
+print(list1==list3)
+print(list1!=list2)
+print(list1>list2)
+print(list1<list2)
+print(list1<list3)
+print(list1<=list3)
+print("----------------------------------")
+list1=[10,20,30]
+list2=[20,90,70]
+print(min(list1))
+print(max(list1))
+list1.clear()
+print(len(list1))

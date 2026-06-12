@@ -1,0 +1,9 @@
+s1={10,50,60}
+print(s1)
+s2=s1.copy()
+print(s2)
+s3=s1
+print(s3)
+print(id(s1))
+print(id(s2))
+print(id(s3))

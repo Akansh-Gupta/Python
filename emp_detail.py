@@ -1,0 +1,12 @@
+empId=input("Enter employee ID :")
+name=input("Enter name :")
+salary=input("Enter salary :")
+gender=input("Enter gender :")
+married=input("Are you married? [True/False] :")
+
+print("---------- Employee Details ----------")
+print("Emp ID :",empId)
+print("Name :",name)
+print("Gender  :",gender)
+print("Marriage status :",married)
+print("--------------------------------------")

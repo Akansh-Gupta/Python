@@ -1,0 +1,12 @@
+s="HelloEveryone"
+print(s)
+print(s[3:7])
+print(s[3:])
+print(s[3:10:2])
+print(s[2:-2])
+print(s[::2])
+print(s[::-1])
+print(s[:2])
+print(s[:])
+print(s[::])
+print(s[::1])
